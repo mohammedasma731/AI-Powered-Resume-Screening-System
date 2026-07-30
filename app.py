@@ -94,8 +94,8 @@ st.sidebar.info("""
 ✅ Hiring Recommendation
 """)
 
-st.title("💼 SmartHire")
-st.caption("AI Resume Screening & Candidate Evaluation System")
+st.title("🤖 AI-Powered Resume Screening System")
+st.caption("An Intelligent Applicant Tracking System (ATS) using Machine Learning")
 
 # ======================================================
 # Candidate Mode
